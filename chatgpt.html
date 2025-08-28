@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sweden Flag</title>
+  <style>
+    body {
+      background: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100px;
+    }
+
+    .flag {
+      position: relative;
+      width: 160px;
+      height: 100px;
+      background-color: darkblue
+    };
+
+    .vertical-stripe, .horizontal-stripe {
+      position: absolute;
+      background-color: yellow;
+    }
+
+    .vertical-stripe {
+        position:absolute;
+        background-color: yellow;
+      left: 50px;  
+      width: 20px; 
+      height: 100%;
+    }
+
+    .horizontal-stripe {
+        position:absolute;
+        background-color: yellow;
+      top: 40px;   
+      height: 20px; 
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div class="flag">
+    <div class="vertical-stripe"></div>
+    <div class="horizontal-stripe"></div>
+  </div>
+</body>
+</html>
